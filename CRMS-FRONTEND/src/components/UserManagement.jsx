@@ -53,7 +53,7 @@ export default function UserManagement() {
         setNewUser({ name: '', email: '', password: '' });
         setShowAddForm(false);
         fetchUsers(); // Refresh user list
-      } else {
+      } else { 
         setError(response.message);
       }
     } catch (err) {
