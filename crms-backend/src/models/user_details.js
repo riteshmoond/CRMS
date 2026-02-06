@@ -11,7 +11,7 @@ module.exports = (sequelize, DataTypes) => {
      * The `models/index` file will call this method automatically.
      */
     static associate(models) {
-    //  User_details.belongsTo(models.User, { foreignKey: 'userId', as: 'user' , onDelete: 'CASCADE' , onUpdate: 'CASCADE' });
+     User_details.belongsTo(models.User, { foreignKey: 'userId', as: 'user' , onDelete: 'CASCADE' , onUpdate: 'CASCADE' });
     }
   }
   User_details.init({

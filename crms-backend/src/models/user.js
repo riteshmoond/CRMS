@@ -10,7 +10,7 @@ module.exports = (sequelize, DataTypes) => {
      * The `models/index` file will call this method automatically.
      */
     static associate(models) {
-      // User.hasOne(models.User_details, { foreignKey: 'userId', as: 'details' , onDelete: 'CASCADE' , onUpdate: 'CASCADE' });
+      User.hasOne(models.User_details, { foreignKey: 'userId', as: 'details' , onDelete: 'CASCADE' , onUpdate: 'CASCADE' });
     }
   }
   User.init({

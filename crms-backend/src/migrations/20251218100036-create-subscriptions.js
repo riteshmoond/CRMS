@@ -10,7 +10,7 @@ module.exports = {
         type: Sequelize.INTEGER
       },
       plan_id: {
-        type: Sequelize.STRING,
+        type: Sequelize.INTEGER,
         allowNull:false,
         references: {
           model: 'plans',
@@ -40,7 +40,7 @@ module.exports = {
       status:{
         type:Sequelize.BOOLEAN,
         allowNull:false,
-        defaultValue:'Active',
+        defaultValue:false,
         
       },
       createdAt: {
